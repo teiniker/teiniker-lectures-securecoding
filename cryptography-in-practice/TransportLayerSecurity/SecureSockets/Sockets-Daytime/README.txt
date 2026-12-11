@@ -1,10 +1,10 @@
 How to Start the Server?
 -------------------------------------------------------------------------------
-
+java -cp ./target/classes org.se.lab.DaytimeServer
 $ cd Sockets-Daytime/
 $ mvn compile
 
-$ java -cp ./target/classes org.se.lab.DaytimeServer
+$ 
 Starting server....done
 
 

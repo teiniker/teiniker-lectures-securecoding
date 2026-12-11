@@ -3,7 +3,6 @@ package org.se.lab;
 import java.io.IOException;
 import java.io.OutputStreamWriter;
 import java.io.Writer;
-import java.util.Arrays;
 import java.util.Date;
 
 import javax.net.ssl.SSLServerSocket;
@@ -15,7 +14,8 @@ public class SSLDaytimeServer
 {
 	public static void main(String[] arstring)
 	{
-		try(SSLServerSocket server = (SSLServerSocket) SSLServerSocketFactory.getDefault().createServerSocket(9013))
+		try(SSLServerSocket server = 
+			(SSLServerSocket) SSLServerSocketFactory.getDefault().createServerSocket(9013))
 		{
 			System.out.println("Starting server.." + server);
 
